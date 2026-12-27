@@ -1,0 +1,5 @@
+# Todas las webs de alexcantos16.github.io están abiertas a los buscadores
+User-agent: *
+Allow: /
+
+Sitemap: https://alexcantos16.github.io/me-compro-un-piso/sitemap.xml
