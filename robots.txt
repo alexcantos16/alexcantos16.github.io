@@ -3,3 +3,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://alexcantos16.github.io/me-compro-un-piso/sitemap.xml
+Sitemap: https://alexcantos16.github.io/sopes-de-lletres/sitemap.xml
